@@ -1,0 +1,2 @@
+wwwroot\uploads\profiles\test-image.txt
+wwwroot\uploads\profiles\user_8_d1210ff8-e365-4eaf-a9d7-734853637e31.jpg
